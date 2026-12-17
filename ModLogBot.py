@@ -972,6 +972,7 @@ async def purge(
         embed.description += f"\n**Moderator:** {interaction.user.nick or interaction.user.display_name} (<@{interaction.user.id}>)"
         embed.description += f"\n**Channel:** <#{channel.id}>"
         embed.description += f"\n**Reason:** {reason}"
+        embed.description += f"\n**Total Messages:** {len(purged)}"
 
         embed.description += "\n**Users:**"
         for author in users:
